@@ -1,0 +1,8 @@
+$ python -m xgmodel score --x 94 --y 34 --situation penalty
+{"xg": 0.7619, "distance_m": 11.0, "angle_deg": 36.81, "inputs": {"x": 94.0, "y": 34.0, "body_part": "right_foot", "assist_type": "none", "situation": "penalty"}}
+$ python -m xgmodel score --x 99 --y 31 --body-part head --assist-type cross
+{"xg": 0.1731, "distance_m": 6.71, "angle_deg": 54.26, "inputs": {"x": 99.0, "y": 31.0, "body_part": "head", "assist_type": "cross", "situation": "open_play"}}
+$ python -m xgmodel score --x 78 --y 40
+{"xg": 0.0331, "distance_m": 27.66, "angle_deg": 14.73, "inputs": {"x": 78.0, "y": 40.0, "body_part": "right_foot", "assist_type": "none", "situation": "open_play"}}
+$ python -m xgmodel score --x 96 --y 30 --assist-type cutback
+{"xg": 0.3939, "distance_m": 9.85, "angle_deg": 38.24, "inputs": {"x": 96.0, "y": 30.0, "body_part": "right_foot", "assist_type": "cutback", "situation": "open_play"}}

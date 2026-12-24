@@ -1,0 +1,96 @@
+{
+  "n_train": 6716,
+  "n_test": 2284,
+  "models": {
+    "logistic": {
+      "n_shots": 2284,
+      "goals": 317,
+      "total_xg": 324.3227,
+      "brier": 0.104,
+      "brier_skill": 0.13,
+      "log_loss": 0.3526,
+      "ece": 0.0176,
+      "roc_auc": 0.7512
+    },
+    "gbm": {
+      "n_shots": 2284,
+      "goals": 317,
+      "total_xg": 321.8591,
+      "brier": 0.1054,
+      "brier_skill": 0.1183,
+      "log_loss": 0.3636,
+      "ece": 0.0271,
+      "roc_auc": 0.7365
+    },
+    "baseline_constant": {
+      "n_shots": 2284,
+      "goals": 317,
+      "total_xg": 323.0792,
+      "brier": 0.1195,
+      "brier_skill": -0.0001,
+      "log_loss": 0.4028,
+      "ece": 0.0027,
+      "roc_auc": 0.5
+    },
+    "oracle_true_xg": {
+      "n_shots": 2284,
+      "goals": 317,
+      "total_xg": 333.2246,
+      "brier": 0.1035,
+      "brier_skill": 0.1338,
+      "log_loss": 0.3482,
+      "ece": 0.0176,
+      "roc_auc": 0.7546
+    }
+  },
+  "selected_model": "logistic",
+  "skill_recovery": {
+    "n_players": 76,
+    "spearman": 0.6578,
+    "p_value": 1.073e-10
+  },
+  "oof_selected_model": {
+    "n_shots": 9000,
+    "goals": 1267,
+    "total_xg": 1267.3155,
+    "brier": 0.0997,
+    "brier_skill": 0.176,
+    "log_loss": 0.3341,
+    "ece": 0.0062,
+    "roc_auc": 0.7814
+  },
+  "players_flagged": {
+    "over": 8,
+    "under": 3,
+    "total": 111
+  },
+  "logistic_coefficients": {
+    "distance": -1.1444,
+    "body_head": -0.2177,
+    "assist_set_piece": -0.1759,
+    "sit_free_kick": -0.1667,
+    "assist_cross": -0.0853,
+    "sit_open_play": -0.0825,
+    "body_other": -0.081,
+    "dist_x_angle": -0.0586,
+    "assist_none": -0.0362,
+    "header_distance": -0.0275,
+    "sit_corner": -0.0127,
+    "assist_pass": 0.0397,
+    "sit_counter": 0.0682,
+    "body_left_foot": 0.0891,
+    "assist_through_ball": 0.1105,
+    "body_right_foot": 0.1193,
+    "assist_cutback": 0.1581,
+    "angle": 0.2799,
+    "log_distance": 0.3595,
+    "sit_penalty": 0.3679
+  },
+  "charts": [
+    "shot_map_test_set.png",
+    "shot_map_top_team.png",
+    "reliability_curve.png",
+    "player_goals_minus_xg.png",
+    "team_goals_minus_xg.png"
+  ]
+}
